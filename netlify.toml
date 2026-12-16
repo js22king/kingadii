@@ -1,0 +1,4 @@
+# Plain static site: index.html and assets live at the repository root,
+# so publish the root directly. No build step is needed.
+[build]
+  publish = "."
