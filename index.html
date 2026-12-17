@@ -164,6 +164,7 @@ body{background-image:none!important}
         <a href="#business" class="hide-sm">Other DII products</a>
         <a href="#app" class="cta">Get the app</a>
       </nav>
+      <div id="google_translate_element" class="gtx" aria-label="Translate this site"></div>
       <details>
         <summary aria-label="More pages">☰ <span class="hide-sm">Menu</span></summary>
         <div class="menu">
@@ -1157,5 +1158,23 @@ footer.f{border-top:1px solid var(--line);padding:32px 0;text-align:center;color
   window.addEventListener('hashchange',function(){d.open=false;});
 })();
 </script>
+<style>
+.gtx{flex-shrink:0;font-size:12px}
+.gtx .goog-te-gadget-simple{background:var(--panel);border:1px solid var(--gold);border-radius:4px;padding:4px 8px}
+.gtx .goog-te-gadget-simple a,.gtx .goog-te-gadget-simple span{color:var(--gold)!important;text-decoration:none}
+.gtx .goog-te-gadget-icon{display:none}
+.goog-te-banner-frame,body>.skiptranslate iframe{display:none!important}
+body{top:0!important}
+</style>
+<script>
+function googleTranslateElementInit(){
+  new google.translate.TranslateElement({
+    pageLanguage:'en',
+    includedLanguages:'es,fr,zh-CN,ar,pt,hi,ru,de,ja,ko',
+    layout:google.translate.TranslateElement.InlineLayout.SIMPLE
+  },'google_translate_element');
+}
+</script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script>
 </body>
 </html>
