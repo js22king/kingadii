@@ -3,13 +3,25 @@
 <head>
 <meta charset="utf-8">
 <!-- Google Tag Manager -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W59Q7NVW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
   function gtag(){dataLayer.push(arguments);}
+  // Consent Mode: analytics and ads stay off until the visitor accepts.
+  gtag('consent', 'default', {
+    analytics_storage: 'denied', ad_storage: 'denied',
+    ad_user_data: 'denied', ad_personalization: 'denied',
+    functionality_storage: 'granted', security_storage: 'granted',
+    wait_for_update: 500
+  });
+  try {
+    if (localStorage.getItem('kinga_consent') === 'granted') {
+      gtag('consent', 'update', {analytics_storage: 'granted', ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted'});
+    }
+  } catch (e) {}
+  window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
   gtag('js', new Date());
 </script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W59Q7NVW"></script>
 <!-- End Google Tag Manager -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kinga | Universal GPS Alarm for Watches &amp; Jewelry | Patent Pending Snatch-and-Grab Protection</title>
@@ -1185,5 +1197,43 @@ function googleTranslateElementInit(){
 }
 </script>
 <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script>
+<div id="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie consent" hidden>
+  <p>We use cookies to understand how visitors use our site and to improve it. Analytics cookies only run if you accept. Essential cookies keep the site working.</p>
+  <div class="cb-actions">
+    <button type="button" id="cb-reject">Reject</button>
+    <button type="button" id="cb-accept">Accept</button>
+  </div>
+</div>
+<button type="button" id="cb-settings" aria-label="Cookie settings">Cookie settings</button>
+<style>
+#cookie-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:1000;max-width:640px;margin:0 auto;padding:16px 18px;background:var(--panel);color:var(--ink);border:1px solid var(--gold);border-radius:8px;box-shadow:0 12px 30px rgba(0,0,0,.45);font-size:14px;line-height:1.5}
+#cookie-banner[hidden]{display:none}
+#cookie-banner p{margin:0 0 12px}
+#cookie-banner .cb-actions{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+#cookie-banner button{padding:9px 18px;border-radius:999px;font-weight:700;font-size:13px;cursor:pointer;border:1px solid var(--gold)}
+#cb-reject{background:transparent;color:var(--gold)}
+#cb-accept{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#14120e}
+#cb-settings{position:fixed;left:12px;bottom:12px;z-index:999;padding:6px 10px;font-size:11px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--gold);cursor:pointer;opacity:.85}
+</style>
+<script>
+(function(){
+  var banner=document.getElementById('cookie-banner');
+  var settings=document.getElementById('cb-settings');
+  var choice=null;
+  try{choice=localStorage.getItem('kinga_consent');}catch(e){}
+  function show(){banner.hidden=false;settings.style.display='none';}
+  function hide(){banner.hidden=true;settings.style.display='';}
+  function save(v){
+    try{localStorage.setItem('kinga_consent',v);}catch(e){}
+    var g=v==='granted'?'granted':'denied';
+    if(typeof gtag==='function'){gtag('consent','update',{analytics_storage:g,ad_storage:g,ad_user_data:g,ad_personalization:g});}
+    hide();
+  }
+  document.getElementById('cb-accept').addEventListener('click',function(){save('granted');});
+  document.getElementById('cb-reject').addEventListener('click',function(){save('denied');});
+  settings.addEventListener('click',show);
+  if(choice==='granted'||choice==='denied'){hide();}else{show();}
+})();
+</script>
 </body>
 </html>
