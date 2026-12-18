@@ -69,7 +69,7 @@ header.top{position:sticky;top:0;z-index:20}
 body:has(.page:target:not(#home)) #home{display:none}
 #home:target{display:block}
 nav a{padding:4px 0;border-bottom:2px solid transparent}
-body:not(:has(.page:target)) nav a[href="#home"],body:has(#modules:target) nav a[href="#modules"],body:has(#value:target) nav a[href="#value"],body:has(#vault:target) nav a[href="#vault"],body:has(#buy:target) nav a[href="#buy"],body:has(#watch-details:target) nav a[href="#buy"],body:has(#app:target) nav a[href="#app"],body:has(#dealers:target) nav a[href="#dealers"]{border-bottom-color:var(--gold)}
+body:not(:has(.page:target)) nav a[href="#home"],body:has(#modules:target) nav a[href="#modules"],body:has(#value:target) nav a[href="#value"],body:has(#vault:target) nav a[href="#vault"],body:has(#buy:target) nav a[href="#buy"],body:has(#watch-details:target) nav a[href="#buy"],body:has(#app:target) nav a[href="#app"],body:has(#dealers:target) nav a[href="#dealers"],body:has(#dealer-app:target) nav a[href="#dealers"]{border-bottom-color:var(--gold)}
 </style>
 <script type="application/ld+json">
 {
@@ -883,6 +883,34 @@ body{background-image:none!important}
     <div style="margin:0 0 22px;padding:18px 20px;border:1px solid var(--gold);border-radius:4px;background:var(--panel2)"><p class="eyebrow" style="margin:0 0 8px">Dealer access and Kinga Verified selling</p><p style="margin:0">Access the full Kinga Dealer Network with your standard account to secure your high-value inventory and message other industry peers. To sell directly on the main Kinga app, apply for Kinga Verified status. Once approved, you can list and sell unlimited pieces on our marketplace for a flat monthly fee—keeping 100% of your sales with no commission or per-item costs.</p></div>
     <div style="margin:0 0 22px;padding:18px 20px;border:2px solid var(--gold);border-radius:6px;background:var(--panel)">
       <p class="eyebrow" style="margin:0 0 8px">A separate app built just for dealers</p>
+      <p style="margin:0 0 12px">The Kinga Dealer Network app has everything a dealer needs: inventory, pricing, valuations, a free document vault, dealer-to-dealer messaging and more, all connected to the main Kinga app.</p>
+      <a class="btn solid" href="#dealer-app">Get the Kinga Dealer Network app</a>
+    </div>
+    <h3 style="font-size:26px;margin-top:8px">How It Works</h3>
+    <div class="grid" style="margin-top:16px">
+      <div class="card"><p class="eyebrow">01</p><h3>Simple Verification</h3><p class="note">Submit your business details. Any verifiable dealer, jeweler, or industry company can join. We just need to confirm your company status.</p></div>
+      <div class="card"><p class="eyebrow">02</p><h3>Kinga Verified Status</h3><p class="note">Once verified, you can apply to unlock Kinga Verified status. This allows you to sell directly on the main Kinga app and access exclusive features.</p></div>
+      <div class="card"><p class="eyebrow">03</p><h3>NFC Inventory Tracking</h3><p class="note">Replace manual sign-out logs. Staff simply tap their phones to NFC tags to check items out, just like tap-to-pay. The system logs the user and timestamp automatically, so there's no more worrying about human error or someone forgetting to log an item out. Each item goes to that employee, and administrators can see exactly which employee has items out, how many they have, and where they're located.</p></div>
+      <div class="card"><p class="eyebrow">04</p><h3>Global Location Visibility</h3><p class="note">Track inventory in real-time, whether it's in-building, currently in shipping transit, or anywhere in the world. Administrators can click for full location details.</p></div>
+      <div class="card"><p class="eyebrow">05</p><h3>Dealer-to-Dealer Messaging</h3><p class="note">Talk to any other dealer on the network. Text back and forth, send pictures and videos, and join group chats with other dealers, all inside the app.</p></div>
+      <div class="card"><p class="eyebrow">06</p><h3>Direct Network Access</h3><p class="note">Provide a dedicated link for dealers to reach the Dealer Network, giving them a direct path to access all verified network features.</p></div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:12px">
+      <a class="btn solid" href="#dealer-app">Kinga Dealer Network app: coming soon</a>
+      <span class="btn" aria-disabled="true" style="opacity:.6;cursor:default">Kinga app: coming soon</span>
+    </div>
+    <p class="note" style="margin:10px 0 0;max-width:760px"><strong style="color:var(--gold)">Why isn't the app live yet?</strong> The Kinga app is directly tied to your DII module. It's an exclusive club, and a module is your way in, so there's no point launching the app before the modules ship. It goes live when they do, free stolen item lookup included.</p>
+    <p style="margin-top:28px"><a href="#business" style="color:var(--gold)">See our other DII products: the retail store alarm and the smart shipping box →</a></p>
+  </div>
+</section>
+
+<section id="dealer-app" class="sec page">
+  <div class="wrap">
+    <p class="eyebrow">Kinga Dealer Network app</p>
+    <h2 style="font-size:clamp(26px,4vw,38px)">The app built for dealers.</h2>
+    <div style="margin:0 0 22px;padding:18px 20px;border:2px solid var(--gold);border-radius:6px;background:var(--panel)">
+      <p class="eyebrow" style="margin:0 0 8px">A separate app built just for dealers</p>
+      <p style="margin:0 0 12px;padding:12px 14px;border-left:3px solid var(--gold);background:var(--panel2)"><strong style="color:var(--gold)">When does the dealer app launch?</strong> Just like the main Kinga app, the Dealer Network app launches alongside our DII modules. The app and the modules go together, so there's no reason to launch it before the modules ship.</p>
       <p style="margin:0 0 10px"><strong style="color:var(--gold)">The Kinga Dealer Network app has everything a dealer needs.</strong> It's a separate app made just for dealers, with all the tools to manage your inventory, keep track of every piece and its prices, and run your business day to day. Any dealer can join the Dealer Network app.</p>
       <ul style="margin:0 0 10px;padding-left:18px;color:var(--muted)">
         <li style="margin-bottom:6px"><strong style="color:var(--gold)">Completely connected to the main app.</strong> The Dealer Network app and the main Kinga app share the same backend. Every item you enter is automatically saved to our backend, encrypted and protected with enterprise-grade security.</li>
@@ -899,21 +927,8 @@ body{background-image:none!important}
       <p style="margin:0 0 10px;font-size:13px;color:var(--muted)"><strong style="color:var(--ink)">Valuations are estimates only.</strong> Our valuation graphs and figures are estimates, not exact prices. They're what our system comes up with based on the information it has received, to give dealers a rough idea. How you use them is up to you.</p>
       <p style="margin:0"><strong style="color:var(--gold)">No listing fees. No percentage.</strong> We don't charge a fee per listing or take a cut of your sales. Once you're a verified dealer, you pay one monthly fee to access the main app's marketplace, and that's it.</p>
     </div>
-    <h3 style="font-size:26px;margin-top:8px">How It Works</h3>
-    <div class="grid" style="margin-top:16px">
-      <div class="card"><p class="eyebrow">01</p><h3>Simple Verification</h3><p class="note">Submit your business details. Any verifiable dealer, jeweler, or industry company can join. We just need to confirm your company status.</p></div>
-      <div class="card"><p class="eyebrow">02</p><h3>Kinga Verified Status</h3><p class="note">Once verified, you can apply to unlock Kinga Verified status. This allows you to sell directly on the main Kinga app and access exclusive features.</p></div>
-      <div class="card"><p class="eyebrow">03</p><h3>NFC Inventory Tracking</h3><p class="note">Replace manual sign-out logs. Staff simply tap their phones to NFC tags to check items out, just like tap-to-pay. The system logs the user and timestamp automatically, so there's no more worrying about human error or someone forgetting to log an item out. Each item goes to that employee, and administrators can see exactly which employee has items out, how many they have, and where they're located.</p></div>
-      <div class="card"><p class="eyebrow">04</p><h3>Global Location Visibility</h3><p class="note">Track inventory in real-time, whether it's in-building, currently in shipping transit, or anywhere in the world. Administrators can click for full location details.</p></div>
-      <div class="card"><p class="eyebrow">05</p><h3>Dealer-to-Dealer Messaging</h3><p class="note">Talk to any other dealer on the network. Text back and forth, send pictures and videos, and join group chats with other dealers, all inside the app.</p></div>
-      <div class="card"><p class="eyebrow">06</p><h3>Direct Network Access</h3><p class="note">Provide a dedicated link for dealers to reach the Dealer Network, giving them a direct path to access all verified network features.</p></div>
-    </div>
-    <div style="display:flex;flex-wrap:wrap;gap:12px">
-      <span class="btn solid" aria-disabled="true" style="opacity:.6;cursor:default">Kinga Dealer Network app: coming soon</span>
-      <span class="btn" aria-disabled="true" style="opacity:.6;cursor:default">Kinga app: coming soon</span>
-    </div>
-    <p class="note" style="margin:10px 0 0;max-width:760px"><strong style="color:var(--gold)">Why isn't the app live yet?</strong> The Kinga app is directly tied to your DII module. It's an exclusive club, and a module is your way in, so there's no point launching the app before the modules ship. It goes live when they do, free stolen item lookup included.</p>
-    <p style="margin-top:28px"><a href="#business" style="color:var(--gold)">See our other DII products: the retail store alarm and the smart shipping box →</a></p>
+    <span class="btn solid" aria-disabled="true" style="opacity:.6;cursor:default">Kinga Dealer Network app: coming soon</span>
+    <p style="margin-top:24px"><a href="#dealers" style="color:var(--gold)">← Back to the Kinga Dealer Network</a></p>
   </div>
 </section>
 
