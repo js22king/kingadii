@@ -256,7 +256,7 @@ body{background-image:none!important}
       <p style="margin:0;color:var(--muted)">Our platform also hosts a free recovery database. Located on the front screen of the Kinga app, directly below the sign-in prompt, this search tool lets anyone check an asset's status, helping make sure stolen goods have nowhere to hide. <a href="#lookup" style="color:var(--gold)">How the free lookup works →</a></p>
     </div>
     <p style="max-width:720px;margin:0 auto 28px;color:var(--muted)">Kinga LLC builds every module on Discrete Integrated Intelligence, which is what DII stands for. The intelligence is universal, and it drives a specialized family of modules built for watches, necklaces, bracelets and rings.</p>
-    <div style="max-width:760px;margin:0 auto 30px;padding:22px 24px;border:1px solid var(--gold);border-radius:4px;background:var(--panel2);text-align:left">
+    <div id="about" style="max-width:760px;margin:0 auto 30px;padding:22px 24px;border:1px solid var(--gold);border-radius:4px;background:var(--panel2);text-align:left">
       <p class="eyebrow" style="margin:0 0 10px">Our mission</p>
       <p style="margin:0 0 10px;font-size:17px">Kinga LLC exists to make theft fail. Our patent pending Discrete Integrated Intelligence (DII) builds live GPS tracking and instant alarms directly into the things people and businesses value most. It began with watches and jewelry, and DII protects far more than what you wear. Built into cardboard packaging, it lets shippers track every box in real time and know the moment one is cut open, taking on the cargo theft that hits freight trains and shipments across the country. In retail stores, our alarm system helps stop shrink before merchandise walks out the door. From your wrist to the rail yard to the sales floor, one technology protects it all.</p>
       <p style="margin:0 0 10px;color:var(--muted)">Our security alarm modules are born from our team's deep, lived, real-world experience with how theft actually happens. We know what collectors and dealers actually face. Security is our sole obsession.</p>
@@ -1066,6 +1066,12 @@ body{background-image:none!important}
 
 <style>
 footer.f{border-top:1px solid var(--line);padding:32px 0;text-align:center;color:var(--muted);font-size:13px}
+.fcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:22px;text-align:left;max-width:960px;margin:0 auto 26px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.fcols h4{margin:0 0 10px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.fcols ul{list-style:none;margin:0;padding:0}
+.fcols li{margin:0 0 7px}
+.fcols a,.fcols button.flink{color:var(--ink);text-decoration:none;font-size:13px;background:none;border:0;padding:0;cursor:pointer;font-family:inherit}
+.fcols a:hover,.fcols button.flink:hover{color:var(--gold)}
 </style>
 <style>
 .phone{width:300px;max-width:100%;margin:0 auto;padding:14px;border:2px solid var(--gold);border-radius:38px;background:#0c0b09;box-shadow:0 18px 40px rgba(0,0,0,.45)}
@@ -1250,6 +1256,31 @@ footer.f{border-top:1px solid var(--line);padding:32px 0;text-align:center;color
 
 <footer class="f">
   <div class="wrap">
+    <div class="fcols">
+      <div><h4>Contact us</h4><ul>
+        <li><a href="tel:+18553445464">Call 1-855-DIIKING</a></li>
+        <li><a href="mailto:jking@kingallc.com">Email us</a></li>
+        <li><a href="mailto:jking@kingallc.com?subject=Dealer%20Programs">Dealer inquiries</a></li>
+        <li><a href="mailto:jking@kingallc.com?subject=Business%20and%20Manufacturing">Business and manufacturing</a></li>
+      </ul></div>
+      <div><h4>Products</h4><ul>
+        <li><a href="#modules">DII modules</a></li>
+        <li><a href="#buy">Pre-order</a></li>
+        <li><a href="#vault">Asset Vault</a></li>
+        <li><a href="#app">Kinga app</a></li>
+        <li><a href="#business">Retail alarm and Smart Box</a></li>
+      </ul></div>
+      <div><h4>Company</h4><ul>
+        <li><a href="#about">About Kinga</a></li>
+        <li><a href="#dealers">Dealer Network</a></li>
+        <li><a href="#dealer-app">Dealer app</a></li>
+        <li><a href="#lookup">Stolen item lookup</a></li>
+      </ul></div>
+      <div><h4>Legal</h4><ul>
+        <li><a href="#terms">Terms of Service</a></li>
+        <li><button type="button" class="flink" onclick="var b=document.getElementById('cb-settings');if(b)b.click()">Cookie settings</button></li>
+      </ul></div>
+    </div>
     <span class="logo" style="width:44px;height:51px;margin-bottom:6px"></span>
     <div style="font-family:Didot,Georgia,serif;letter-spacing:.18em;color:var(--gold);font-size:18px;margin-bottom:8px">KINGA</div>
     <p style="margin:0">Kinga LLC · Kinga app · DII modules · Live valuations · Asset Vault</p>
