@@ -123,6 +123,14 @@ body:not(:has(.page:target)) nav a[href="#home"],body:has(#modules:target) nav a
     "@type": "Answer",
     "text": "No. None of our alarm modules damage your watches or jewelry, and none of them affect their value. On watches, they also do not affect the horology or mechanical movement in any way."
    }
+  },
+  {
+   "@type": "Question",
+   "name": "What everyday problems does Kinga solve?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Kinga is built for the moments that happen on an ordinary day. If someone grabs your chain or watch, you're alerted on your phone the instant it's taken, and live GPS shows where it goes. If you take your ring off and leave it behind, the Kinga DII Ring Finder Module alerts your phone the moment it leaves your finger. If you walk away from your phone, your module lets you know before you leave the area. If you're about to buy a pre-owned piece, the free Stolen Item Lookup lets you check it first. And if you're sending a piece somewhere, shipping mode lets you track it the whole way."
+   }
   }
  ]
 }
@@ -241,6 +249,20 @@ body{background-image:none!important}
       <a class="btn" href="#modules">See how it works</a>
     </div>
     <p style="max-width:620px;margin:-24px auto 34px;padding:8px 14px;border-radius:6px;background:var(--panel);font-size:13px;color:var(--ink)"><strong style="color:var(--gold)">Why pre-order?</strong> Demand is high, so our first production batches go to pre-orders before anything else. Pre-ordering secures your spot in line, with a full refund guarantee.</p>
+    <div id="everyday" style="max-width:860px;margin:0 auto 30px;text-align:left">
+      <p class="eyebrow" style="text-align:center;margin:0 0 8px">Real life · Everyday moments</p>
+      <h2 style="text-align:center;font-size:clamp(26px,4vw,38px);margin:0 0 8px">It only takes a second.</h2>
+      <p style="max-width:680px;margin:0 auto 18px;text-align:center;color:var(--muted)">Nobody plans on losing a piece. It happens on an ordinary day, in an ordinary place. Kinga is built for that one second.</p>
+      <div class="ep-grid">
+        <div class="ep"><p class="ep-p">Someone grabs your chain while you're pumping gas.</p><p class="ep-s"><strong>With Kinga:</strong> the instant it's snatched, you're notified on your phone, and live 24/7 GPS shows exactly where it goes.</p></div>
+        <div class="ep"><p class="ep-p">Someone rips your watch off your wrist on a busy street.</p><p class="ep-s"><strong>With Kinga:</strong> on models with audible alerts, a sudden alarm sounds the moment the snatch begins, so you flinch and pull away on reflex, often before the thief can get hold of it.</p></div>
+        <div class="ep"><p class="ep-p">You take your ring off to wash your hands and walk away without it.</p><p class="ep-s"><strong>With Kinga:</strong> the Kinga DII Ring Finder Module alerts your phone the moment your ring comes off your finger, so you know right away and can find it in the Kinga app.</p></div>
+        <div class="ep"><p class="ep-p">Your watch goes missing from your hotel room on a trip.</p><p class="ep-s"><strong>With Kinga:</strong> open the Kinga app and see where your protected piece is, any time.</p></div>
+        <div class="ep"><p class="ep-p">Someone takes a piece from your home while you're out.</p><p class="ep-s"><strong>With Kinga:</strong> on our seamlessly integrated modules the alarm is silent by default, so the thief hears nothing while you get every notification on your phone and keep live GPS tracking.</p></div>
+        <div class="ep"><p class="ep-p">You're about to buy a pre-owned watch from someone you've never met.</p><p class="ep-s"><strong>With Kinga:</strong> check it in the free Stolen Item Lookup first. No account needed.</p></div>
+      </div>
+      <p style="margin:16px 0 0;text-align:center;font-family:Didot,Georgia,serif;font-size:clamp(18px,2.6vw,22px);color:var(--gold)">Everyday life, protected. That's Kinga.</p>
+    </div>
     <div id="no-damage-guarantee" style="max-width:760px;margin:0 auto 30px;padding:18px 22px;border:2px solid var(--gold);border-radius:6px;background:var(--panel);text-align:left">
       <p class="eyebrow" style="margin:0 0 8px">Our no-damage, no-value-loss guarantee</p>
       <p style="margin:0;font-size:17px">None of our alarm modules damage your watches or jewelry, and none of them affect their value. On watches, they also do not affect the horology or mechanical movement in any way.</p>
@@ -313,7 +335,7 @@ body{background-image:none!important}
     </div>
     <a href="#proximity" style="display:block;max-width:720px;margin:0 auto 22px;padding:14px 18px;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:4px;background:var(--panel2);text-align:left;text-decoration:none">
       <span style="display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:4px">Proximity protection · Never lose your phone</span>
-      <span style="display:block;color:var(--muted)">Your module and your phone keep each other close. Walk more than 30 feet away from either one and Kinga alerts you before you leave the area. You can set the distance to whatever suits you. <span style="color:var(--gold)">See how it works →</span></span>
+      <span style="display:block;color:var(--muted)"><strong style="color:var(--ink)">Ever left your phone behind at dinner?</strong> Your module and your phone keep each other close. Walk more than 30 feet away from either one and Kinga alerts you before you leave the area. You can set the distance to whatever suits you. <span style="color:var(--gold)">See how it works →</span></span>
     </a>
     <a href="#lookup" style="display:block;max-width:760px;margin:8px auto 34px;padding:26px 22px;border:2px solid var(--gold);border-radius:6px;background:linear-gradient(160deg,var(--panel),var(--panel2));box-shadow:0 10px 30px rgba(0,0,0,.25);text-decoration:none;color:var(--ink)">
       <p class="eyebrow" style="margin:0 0 8px">100% free · No account needed</p>
@@ -345,6 +367,12 @@ body{background-image:none!important}
 .steps{list-style:none;padding:0;margin:0;counter-reset:s}
 .steps li{counter-increment:s;padding:10px 0 10px 44px;position:relative;border-bottom:1px solid var(--line)}
 .steps li:before{content:counter(s);position:absolute;left:0;top:10px;width:28px;height:28px;border:1px solid var(--gold);color:var(--gold);border-radius:50%;text-align:center;line-height:26px;font-size:13px}
+.ep-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.ep{padding:16px 18px;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:4px;background:var(--panel);text-align:left}
+.ep-p{margin:0 0 6px;font-family:Didot,Georgia,serif;font-size:19px;line-height:1.3;color:var(--ink)}
+.ep-s{margin:0;font-size:15px;color:var(--muted)}
+.ep-s strong,.ep-line strong{color:var(--gold)}
+.ep-line{margin:0 0 16px;padding:12px 14px;border:1px dashed var(--gold);border-radius:4px}
 </style>
 <section class="sec">
   <div class="wrap">
@@ -393,6 +421,7 @@ body{background-image:none!important}
       <div class="card"><h3 style="font-size:19px">Can I choose a silent or audible alarm?</h3><p class="note" style="margin:0">Yes. Some modules default to a silent alarm for covert tracking, and models with audible alerts can sound directly from the piece. You can always switch how your alarm behaves in the Kinga app.</p></div>
       <div class="card"><h3 style="font-size:19px">Why isn't the Kinga app available yet?</h3><p class="note" style="margin:0">The Kinga app is directly tied to your Kinga DII module. It's an exclusive club, and a module is your way in, so there's no point launching the app before the modules ship. It goes live when they do, free stolen item lookup included.</p></div>
       <div class="card"><h3 style="font-size:19px">Will a Kinga alarm module damage my watch or jewelry or affect its value?</h3><p class="note" style="margin:0">No. None of our alarm modules damage your watches or jewelry, and none of them affect their value. On watches, they also do not affect the horology or mechanical movement in any way.</p></div>
+      <div class="card"><h3 style="font-size:19px">What everyday problems does Kinga solve?</h3><p class="note" style="margin:0">Kinga is built for the moments that happen on an ordinary day. If someone grabs your chain or watch, you're alerted on your phone the instant it's taken, and live GPS shows where it goes. If you take your ring off and leave it behind, the Kinga DII Ring Finder Module alerts your phone the moment it leaves your finger. If you walk away from your phone, your module lets you know before you leave the area. If you're about to buy a pre-owned piece, the free Stolen Item Lookup lets you check it first. And if you're sending a piece somewhere, shipping mode lets you track it the whole way.</p></div>
     </div>
   </div>
 </div>
@@ -411,6 +440,7 @@ body{background-image:none!important}
     <div style="text-align:center;padding:10px 0 30px">
       <p class="eyebrow">Free Stolen Item Lookup · 100% free for everyone</p>
       <h2 style="font-size:clamp(30px,5vw,52px);margin:0 0 12px">Check before you buy.</h2>
+      <p style="max-width:720px;margin:0 auto 12px;font-size:17px">You found the piece you've wanted for years, at a price that feels right, from a seller you've never met. The only question left: is it stolen?</p>
       <p style="max-width:720px;margin:0 auto 16px;color:var(--muted)">Before you spend serious money on a watch, chain or ring, make sure it isn't stolen. Kinga's lookup is 100% free and lives right on the front screen of the Kinga app, directly below the sign-in prompt. You don't need to log in, and you don't need to be a member of the Kinga platform to search.</p>
       <p style="max-width:720px;margin:0 auto;padding:14px 18px;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:4px;background:var(--panel2);text-align:left"><strong style="color:var(--gold)">Why the lookup is in the app, not on this website.</strong> Our registry database grows organically alongside the Kinga app ecosystem, and it relies solely on our own proprietary, verified data for security. That's why every search runs through the app.</p>
     </div>
@@ -461,6 +491,7 @@ body{background-image:none!important}
   <div class="wrap">
     <p class="eyebrow">Kinga Discrete Integrated Intelligence</p>
     <h2 style="font-size:clamp(26px,4vw,38px)">Universal intelligence. A specialized family of hardware.</h2>
+    <p style="margin:0 0 14px;padding:14px 18px;border-left:3px solid var(--gold);background:var(--panel2);font-size:17px">A chain snatched off your neck in a crowd. A watch pulled off your wrist on the street. A ring left behind at the gym. <strong style="color:var(--gold)">These are the everyday moments every Kinga DII module is built for.</strong></p>
     <p style="margin:0 0 14px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)">✦ All Kinga DII modules are patent pending</p>
     <p style="margin:0 0 14px"><strong style="color:var(--gold)">Kinga DII stands for Kinga Discrete Integrated Intelligence.</strong> Every Kinga module, for watches, chains, bracelets and rings, is a Kinga DII module made by Kinga LLC. Kinga DII is our own technology and is not connected to any other company or product.</p>
     <div style="margin:0 0 18px;padding:16px 18px;border:1px solid var(--gold);border-left-width:4px;border-radius:4px;background:var(--panel2)">
@@ -515,6 +546,7 @@ body{background-image:none!important}
       <div class="ff-panels">
         <div class="ff-panel p-w card">
           <h3>Watch modules</h3><p class="pp" style="margin:2px 0 8px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)">Patent pending</p>
+          <p class="ep-line"><strong>The everyday problem:</strong> a watch can be off your wrist in a second, on the street, at a gas station or in a crowd. <strong>How Kinga helps:</strong> your phone is alerted the instant it's taken, and real-time GPS in the Kinga app shows where it goes.</p>
           <div class="grid">
             <div class="opt"><strong>Kinga DII Core Watch Module</strong><br><span class="note" style="letter-spacing:.1em;text-transform:uppercase">Should We Release This? · Seamlessly integrated · Patent pending</span><p class="note">A separate option from our slip-on modules: a seamlessly integrated, permanent architecture fused into your timepiece. Pick the one that fits what you want. We're still deciding whether it drops with the Kinga DII lineup or is held for a synchronized launch with a wider suite of watch alarm modules. Some things are worth protecting a little longer.</p></div>
             <div class="opt"><strong>Kinga DII2 Slip-On Watch Module</strong><br><span class="note" style="letter-spacing:.1em;text-transform:uppercase">Universal slip-on · Patent pending</span><p class="note">The Kinga DII2 is a 100% universal, slip-on alarm module that fits any make or model. It features a high-visibility deterrent, letting thieves know instantly that your watch is locked, loaded, and protected by Kinga. It also comes with 24/7, 365-days-a-year GPS protection.</p></div>
@@ -526,6 +558,7 @@ body{background-image:none!important}
         </div>
         <div class="ff-panel p-n card">
           <h3>Necklace and bracelet module</h3><p class="pp" style="margin:2px 0 8px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)">Patent pending</p>
+          <p class="ep-line"><strong>The everyday problem:</strong> a chain or bracelet is one of the easiest pieces for someone to grab and run with. <strong>How Kinga helps:</strong> the module protects the chain or bracelet itself, so the moment someone tries to snatch it, you're alerted and can track it with real-time GPS.</p>
           <p style="margin:0 0 16px">One module, two pieces. Our Kinga DII modules are universally interchangeable between necklaces and bracelets, so you can move the same hardware seamlessly from your chain to your bracelet and back.</p>
           <p style="margin:0 0 16px"><strong style="color:var(--gold)">No pendant. No charm.</strong> This isn't some pendant hanging off your chain. The Kinga DII module protects the necklace or bracelet itself, so the piece you already own and wear is what's secured. You don't need a pendant or anything else.</p>
           <div class="opt"><strong>Kinga DII Universal Necklace, Chain &amp; Bracelet</strong><br><span class="note" style="letter-spacing:.1em;text-transform:uppercase">Universal chain and bracelet · Patent pending</span><p class="note">Our entry-level module for necklaces and bracelets, and our dedicated jewelry solution. The current price is for our standard universal module, which is intentionally visible as a deterrent. Later on, you'll be able to order the same module in the same metal as your necklace or bracelet: you'll tell us what your piece is made of, and the price will reflect the added cost of gold or other materials.</p></div>
@@ -535,6 +568,7 @@ body{background-image:none!important}
         </div>
         <div class="ff-panel p-r card">
           <h3>Ring module</h3><p class="pp" style="margin:2px 0 8px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)">Patent pending</p>
+          <p class="ep-line"><strong>The everyday problem:</strong> rings come off. You take yours off to wash your hands, it slips off at the beach, or you set it down at the gym and forget it. <strong>How Kinga helps:</strong> your phone alerts you the moment the ring leaves your finger, so you can find it right away in the Kinga app.</p>
           <div class="opt" style="margin-bottom:18px"><strong>Kinga DII Ring Finder Module</strong><br><span class="note" style="letter-spacing:.1em;text-transform:uppercase">Universal ring security · Patent pending</span>
             <p style="margin:8px 0 6px">Engineered for your most prized rings, this ultra-small module is discreetly positioned and practically invisible during normal wear, so it protects your piece without disrupting its appearance.</p>
             <p class="note" style="margin:0">The moment your ring comes off your finger, your phone sounds an alert immediately, so you know right away. The ring itself makes no noise; the alert comes from your phone. Whether you're in salt or fresh water, no matter how deep, or simply out jogging or at a club, you can find your ring right away through the Kinga app.</p>
@@ -585,6 +619,7 @@ body{background-image:none!important}
   <div class="wrap">
     <p class="eyebrow">Real-time market valuations · Coming once we have enough data</p>
     <h2 style="font-size:clamp(26px,4vw,38px)">Watch what your collection is worth, live</h2>
+    <p style="max-width:760px;margin:0 0 18px;font-size:17px">Ask most people what their watch or chain is worth today, and they'll guess. Thinking about selling, upgrading or buying? You shouldn't have to guess.</p>
     <div class="grid">
       <div>
         <p class="lede">Every piece you register in the Kinga app will get a live market valuation, so you can track the worth of your gear as the market moves and see your whole collection at a glance, much like following the stock market.</p>
@@ -621,6 +656,7 @@ body{background-image:none!important}
   <div class="wrap">
     <p class="eyebrow">Kinga Asset Vault</p>
     <h2 style="font-size:clamp(26px,4vw,38px)">Digital provenance. Protection against documentation loss.</h2>
+    <p style="max-width:760px;margin:0 0 18px;font-size:17px">Papers get lost. They get thrown out with the box, lost in a move or tucked in a drawer you can't find. Then the day you go to sell, the buyer offers less because the paperwork is missing.</p>
     <div class="vault">
       <div class="grid">
         <div>
@@ -663,6 +699,7 @@ body{background-image:none!important}
   <div class="wrap">
     <p class="eyebrow">Feature · Proximity tracker</p>
     <h2 style="font-size:clamp(28px,4.5vw,44px)">Never lose your phone.</h2>
+    <p style="max-width:760px;margin:0 0 14px;font-size:17px">You set your phone down at dinner, at the gym or in the back of a car, and walk off without it. It happens to everyone.</p>
     <p class="lede" style="max-width:760px">Every Kinga module connects to your phone. If you walk away and leave your phone behind, or your phone leaves with someone else, your module lets you know before you leave the area.</p>
     <div class="grid" style="margin:24px 0">
       <div class="card"><div class="lk-step">1</div><h3>Pair once</h3><p class="note">Your module connects to your phone through the Kinga app.</p></div>
@@ -681,6 +718,7 @@ body{background-image:none!important}
   <div class="wrap">
     <p class="eyebrow">Feature · Power architecture &amp; management</p>
     <h2 style="font-size:clamp(28px,4.5vw,44px)">Built for long-lasting endurance.</h2>
+    <p style="max-width:760px;margin:0 0 14px;font-size:17px">The last thing you need is one more device to charge every night.</p>
     <p class="lede" style="max-width:760px">Kinga modules are engineered for long-lasting endurance. Battery life depends on three things: the mode your module is in, how often you wear it, and which module it is. Depending on those, modules can last up to a year or more on one battery.</p>
     <p class="lede" style="max-width:760px">Some of our modules can last years without a charge. It all depends on which alarm module you have and how often you use it. A daily module that you switch between watches gets the most use, so it needs charging the most often. If you have a module on every single piece, each one works less, so its battery lasts longer, and you don't have to worry about any one of your pieces getting stolen. If one gets tampered with, you're notified to check it. These are estimates, not guarantees.</p>
     <p class="note" style="max-width:760px">That's why we break it down for you. The Kinga app shows exactly how much battery each of your modules has left.</p>
@@ -760,6 +798,14 @@ body{background-image:none!important}
       <a class="card" href="#power" style="text-decoration:none;color:var(--ink);border-color:var(--gold)"><h3>Long-Lasting Power</h3><p class="note">Engineered for endurance: modules can last up to a year or more on one battery. Battery life depends on the mode, how often you wear the piece and which module it is, and the app shows exactly how much is left. Alert at 15% (customizable). Battery life is not guaranteed: every feature you use draws power, so all figures are estimates only.</p><span style="color:var(--gold)">See battery life →</span></a>
       <div class="card" style="border-color:var(--gold)"><h3>Over-the-Air Updates</h3><p class="note">Like today's newest cars, every Kinga DII alarm module gets new features through over-the-air updates. Everything is already built in, so there's nothing new to buy. Just a simple update, and the surprise shows up on the module you already have.</p></div>
       <div class="card" style="border-color:var(--gold)"><h3>Shipping Mode</h3><p class="note">Sending your watch or jewelry somewhere? Just switch your Kinga DII module to shipping mode, and you can track your high-value piece the whole way while it's in transit.</p></div>
+    </div>
+    <div style="margin:0 0 24px;padding:18px 20px;border:1px solid var(--gold);border-left-width:4px;border-radius:4px;background:var(--panel2)">
+      <p class="eyebrow" style="margin:0 0 8px">Start with what worries you most</p>
+      <ul style="margin:0;padding-left:18px;color:var(--muted)">
+        <li style="margin-bottom:6px"><strong style="color:var(--ink)">"What if someone grabs my watch?"</strong> The Kinga DII2 shows thieves your watch is protected. The Kinga DII2+ protects it without the visible deterrent.</li>
+        <li style="margin-bottom:6px"><strong style="color:var(--ink)">"What if someone snatches my chain or bracelet?"</strong> The Kinga DII Universal Necklace, Chain &amp; Bracelet, one module that moves between both.</li>
+        <li><strong style="color:var(--ink)">"What if I lose my ring?"</strong> The Kinga DII Ring Finder Module alerts your phone the moment it leaves your finger.</li>
+      </ul>
     </div>
     <p class="eyebrow">Choose your modules</p>
     <div class="grid">
@@ -936,6 +982,7 @@ body{background-image:none!important}
     <p class="eyebrow">Kinga Dealer Network</p>
     <h2 style="font-size:clamp(26px,4vw,38px)">Connect, manage, and scale.</h2>
     <p class="lede">The Kinga Dealer Network unites jewelers and dealers on one unified platform. Whether you're an independent jeweler, a multi-store operation, or a specialized wholesaler, our network streamlines your inventory management and broadens your reach.</p>
+    <p style="margin:0 0 22px;padding:14px 18px;border-left:3px solid var(--gold);background:var(--panel2)"><strong style="color:var(--gold)">Sound familiar?</strong> A piece goes out with a salesperson and nobody wrote it down. A shipment is somewhere between you and another dealer. A customer asks what a watch is worth. The Kinga Dealer Network is built for the problems dealers deal with every day.</p>
     <div style="margin:0 0 22px;padding:18px 20px;border:1px solid var(--gold);border-radius:4px;background:var(--panel2)"><p class="eyebrow" style="margin:0 0 8px">Dealer access and Kinga Verified selling</p><p style="margin:0">Access the full Kinga Dealer Network with your standard account to secure your high-value inventory and message other industry peers. To sell directly on the main Kinga app, apply for Kinga Verified status. Once approved, you can list and sell unlimited pieces on our marketplace for a flat monthly fee—keeping 100% of your sales with no commission or per-item costs.</p></div>
     <div style="margin:0 0 22px;padding:18px 20px;border:2px solid var(--gold);border-radius:6px;background:var(--panel)">
       <p class="eyebrow" style="margin:0 0 8px">A separate app built just for dealers</p>
@@ -964,6 +1011,7 @@ body{background-image:none!important}
   <div class="wrap">
     <p class="eyebrow">Kinga Dealer Network app</p>
     <h2 style="font-size:clamp(26px,4vw,38px)">The app built for dealers.</h2>
+    <p style="max-width:760px;margin:0 0 18px;font-size:17px">You make the sale, hand over the piece, and your customer walks out the door hoping it stays safe. With the Kinga Dealer Network app, you transfer a piece protected by a Kinga DII module to them in the main Kinga app with one tap, so they leave knowing they can see where it is, right from their phone.</p>
     <div style="margin:0 0 22px;padding:18px 20px;border:2px solid var(--gold);border-radius:6px;background:var(--panel)">
       <p class="eyebrow" style="margin:0 0 8px">A separate app built just for dealers</p>
       <p style="margin:0 0 12px;padding:12px 14px;border-left:3px solid var(--gold);background:var(--panel2)"><strong style="color:var(--gold)">When does the dealer app launch?</strong> Just like the main Kinga app, the Dealer Network app launches alongside our Kinga DII modules. The app and the modules go together, so there's no reason to launch it before the modules ship.</p>
@@ -1078,6 +1126,7 @@ body{background-image:none!important}
     <p class="eyebrow">The Kinga App</p>
     <h2 style="font-size:clamp(26px,4vw,40px)">More Than Tracking. It's Status.</h2>
     <p class="lede">The Kinga ecosystem is designed for those who value exclusivity. Beyond securing your assets, it functions as an exclusive social platform where membership is a statement.</p>
+    <p style="max-width:720px;margin:-14px 0 28px">Buying and selling online usually means bots, scams and fakes. On Kinga, every member is a verified owner, and only vetted dealers can sell.</p>
     <div class="grid" style="margin-bottom:48px">
       <div class="card"><h3>Asset Status &amp; Proof</h3><p class="note">Kinga is the ultimate status symbol and proof of real-world success. Because membership is proven by actual ownership, being on Kinga is automatic verification that you've made it. Our modules are 100% universal, securing any watch, chain, bracelet, or wedding ring with one system.</p></div>
       <div class="card"><h3>The Brokie Filter</h3><p class="note">Membership distinguishes true collectors from the rest. It's not just about what you own; it's about having made it.</p></div>
