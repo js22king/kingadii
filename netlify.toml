@@ -2,3 +2,10 @@
 # so publish the root directly. No build step is needed.
 [build]
   publish = "."
+
+# iPhones and iPads also ask for these icon names; serve the real icon
+# instead of a "not found" error.
+[[redirects]]
+  from = "/apple-touch-icon-precomposed.png"
+  to = "/apple-touch-icon.png"
+  status = 200
